@@ -11,6 +11,7 @@
 运行encrypt 加密 阿里云 ak sk，输出如下内容和密钥文件1.txt：
 
 xrd@xyz encrypt % go run main.go bucketname ak sk endpoint 
+
 加密后的参数:
 OcqG+MKwELqbIvPlPDzCo3MuHlEGl8SOBXbOcRYE3mvzwcbXq+2lBOuNpQtEg3O+rxXG1vxD4fGQmN7V5YvSJFNxjST5MY00QgHRJwrfprrSaZv+syzN2zi4LZT2BNT8U2rgaSer5sZxrQ==
 
